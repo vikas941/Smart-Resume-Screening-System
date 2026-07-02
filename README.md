@@ -64,3 +64,5 @@ POST /match-resume
 3. Calculate Cosine Similarity between vectors.
 4. Generate Match Score, Matched Skills, Missing Skills and Explanation.
 
+
+# Smart-Resume-Screening-System
